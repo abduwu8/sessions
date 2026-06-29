@@ -17,7 +17,7 @@ func registerUser(username string, password string) {
 func main() {
 
 	username := "admin"
-	password := "admin123"
+	password := "admin1234"
 
 	login(username, password)
 
