@@ -1,0 +1,8 @@
+{
+  "username": "alice",
+  "sessionId": "sess001",
+  "files": [
+    { "path": "README.md", "content": "hello from nodered" },
+    { "path": "src/index.js", "content": "console.log('ok')" }
+  ]
+}

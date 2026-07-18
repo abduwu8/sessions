@@ -1,0 +1,26 @@
+# Secrets and local config
+.env
+.env.local
+*.pem
+*.key
+
+# Session output (generated at runtime)
+nodered-sessions/
+**/nodered-sessions/
+
+# Node-RED / Docker runtime data
+node_red_data/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Scratch / local notes
+content.txt
+
+# Duplicate local workspace copies
+flow/
